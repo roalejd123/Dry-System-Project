@@ -1,0 +1,113 @@
+2023-10-30 21:10:12,167 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2023-10-30 21:10:13,884 [INFO] ProjectBuilder:4505 - Time for Generating toolchain IDE Files: 3212mS.
+2023-10-30 21:10:13,886 [INFO] ProjectBuilder:2867 - Time for Copy CMSIS : 1mS.
+2023-10-30 21:10:13,893 [INFO] ProjectBuilder:2867 - Time for Copy CMSIS : 0mS.
+2023-10-30 21:13:37,749 [INFO] Gpio:273 - dependency for GPIO []
+2023-10-30 21:14:34,017 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,525x222,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2023-10-30 21:14:40,466 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2023-10-30 21:14:48,830 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 548516936 Bytes (834666496)
+2023-10-30 21:14:50,805 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 566294144 Bytes (834666496)
+2023-10-30 21:14:52,315 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 606188616 Bytes (834666496)
+2023-10-30 21:14:52,619 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2023-10-30 21:14:52,619 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: TIM1_8F1
+2023-10-30 21:14:52,620 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2023-10-30 21:14:52,620 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2023-10-30 21:14:52,621 [INFO] CodeGenerator:793 - code generatio: config db path: C:\ST\STM32CubeIDE_1.12.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.8.1.202304191431\\db\
+2023-10-30 21:14:52,775 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\license.tmp_save
+2023-10-30 21:14:52,858 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\license.tmp
+2023-10-30 21:14:52,881 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\gpio.tmp_save
+2023-10-30 21:14:52,964 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\gpio.tmp
+2023-10-30 21:14:53,081 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\stm32f1xx_it.c_save
+2023-10-30 21:14:53,200 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\stm32f1xx_it.c
+2023-10-30 21:14:53,211 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Inc\stm32f1xx_it.h_save
+2023-10-30 21:14:53,310 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Inc\stm32f1xx_it.h
+2023-10-30 21:14:53,342 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\stm32f1xx_hal_msp.c_save
+2023-10-30 21:14:53,460 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\stm32f1xx_hal_msp.c
+2023-10-30 21:14:53,468 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\system.tmp_save
+2023-10-30 21:14:53,530 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\system.tmp
+2023-10-30 21:14:53,550 [INFO] CodeEngine:311 - oldGeneratedFile, C:\Project\first\first\Core\Inc\stm32f1xx_hal_conf.h_save
+2023-10-30 21:14:53,641 [INFO] CodeEngine:335 - Generated code: C:\Project\first\first\Core\Inc\stm32f1xx_hal_conf.h
+2023-10-30 21:14:53,672 [WARN] IPConfigManager:3431 - IP not found : TIM
+2023-10-30 21:14:53,673 [WARN] CodeGenerator:3754 - IP not found : null
+2023-10-30 21:14:53,693 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Inc\main.h_save
+2023-10-30 21:14:53,760 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Inc\main.h
+2023-10-30 21:14:53,775 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\main.c_save
+2023-10-30 21:14:53,894 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\main.c
+2023-10-30 21:14:54,563 [INFO] ProjectBuilder:2996 - Time for Copy HAL[1] : 242mS.
+2023-10-30 21:14:54,567 [INFO] ProjectBuilder:4304 - Project Generator version: 3.19.2
+2023-10-30 21:14:54,813 [INFO] ConfigFileManager:1483 - The Die is : DIE410
+2023-10-30 21:14:56,276 [INFO] ProjectBuilder:4505 - Time for Generating toolchain IDE Files: 1708mS.
+2023-10-30 21:14:56,278 [INFO] ProjectBuilder:2867 - Time for Copy CMSIS : 1mS.
+2023-10-30 21:14:56,286 [INFO] ProjectBuilder:2867 - Time for Copy CMSIS : 0mS.
+2023-10-30 21:22:07,853 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2023-10-30 21:27:02,968 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2023-10-30 21:28:58,252 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 703322904 Bytes (893386752)
+2023-10-30 21:28:59,807 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 724491968 Bytes (893386752)
+2023-10-30 21:29:01,320 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 763165512 Bytes (893386752)
+2023-10-30 21:29:01,643 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2023-10-30 21:29:01,643 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: TIM1_8F1
+2023-10-30 21:29:01,643 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2023-10-30 21:29:01,643 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2023-10-30 21:29:01,645 [INFO] CodeGenerator:793 - code generatio: config db path: C:\ST\STM32CubeIDE_1.12.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.8.1.202304191431\\db\
+2023-10-30 21:29:01,793 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\license.tmp_save
+2023-10-30 21:29:01,880 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\license.tmp
+2023-10-30 21:29:01,903 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\gpio.tmp_save
+2023-10-30 21:29:01,994 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\gpio.tmp
+2023-10-30 21:29:02,072 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\stm32f1xx_it.c_save
+2023-10-30 21:29:02,258 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\stm32f1xx_it.c
+2023-10-30 21:29:02,273 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Inc\stm32f1xx_it.h_save
+2023-10-30 21:29:02,349 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Inc\stm32f1xx_it.h
+2023-10-30 21:29:02,385 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\stm32f1xx_hal_msp.c_save
+2023-10-30 21:29:02,476 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\stm32f1xx_hal_msp.c
+2023-10-30 21:29:02,482 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\system.tmp_save
+2023-10-30 21:29:02,554 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\system.tmp
+2023-10-30 21:29:02,575 [INFO] CodeEngine:311 - oldGeneratedFile, C:\Project\first\first\Core\Inc\stm32f1xx_hal_conf.h_save
+2023-10-30 21:29:02,669 [INFO] CodeEngine:335 - Generated code: C:\Project\first\first\Core\Inc\stm32f1xx_hal_conf.h
+2023-10-30 21:29:02,691 [WARN] IPConfigManager:3431 - IP not found : TIM
+2023-10-30 21:29:02,692 [WARN] CodeGenerator:3754 - IP not found : null
+2023-10-30 21:29:02,712 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Inc\main.h_save
+2023-10-30 21:29:02,816 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Inc\main.h
+2023-10-30 21:29:02,835 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\main.c_save
+2023-10-30 21:29:02,954 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\main.c
+2023-10-30 21:29:03,575 [INFO] ProjectBuilder:2996 - Time for Copy HAL[1] : 253mS.
+2023-10-30 21:29:03,579 [INFO] ProjectBuilder:4304 - Project Generator version: 3.19.2
+2023-10-30 21:29:03,835 [INFO] ConfigFileManager:1483 - The Die is : DIE410
+2023-10-30 21:29:05,226 [INFO] ProjectBuilder:4505 - Time for Generating toolchain IDE Files: 1647mS.
+2023-10-30 21:29:05,227 [INFO] ProjectBuilder:2867 - Time for Copy CMSIS : 1mS.
+2023-10-30 21:29:05,233 [INFO] ProjectBuilder:2867 - Time for Copy CMSIS : 0mS.
+2023-10-30 21:44:49,632 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2023-10-30 21:48:38,867 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2023-10-30 21:49:07,770 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 637492976 Bytes (1073741824)
+2023-10-30 21:49:08,819 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 653112144 Bytes (1073741824)
+2023-10-30 21:49:10,023 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 716104040 Bytes (1073741824)
+2023-10-30 21:49:10,265 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2023-10-30 21:49:10,265 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: TIM1_8F1
+2023-10-30 21:49:10,265 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2023-10-30 21:49:10,266 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2023-10-30 21:49:10,267 [INFO] CodeGenerator:793 - code generatio: config db path: C:\ST\STM32CubeIDE_1.12.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.8.1.202304191431\\db\
+2023-10-30 21:49:10,412 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\license.tmp_save
+2023-10-30 21:49:10,499 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\license.tmp
+2023-10-30 21:49:10,518 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\gpio.tmp_save
+2023-10-30 21:49:10,608 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\gpio.tmp
+2023-10-30 21:49:10,652 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\stm32f1xx_it.c_save
+2023-10-30 21:49:10,798 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\stm32f1xx_it.c
+2023-10-30 21:49:10,805 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Inc\stm32f1xx_it.h_save
+2023-10-30 21:49:10,869 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Inc\stm32f1xx_it.h
+2023-10-30 21:49:10,896 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\stm32f1xx_hal_msp.c_save
+2023-10-30 21:49:10,983 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\stm32f1xx_hal_msp.c
+2023-10-30 21:49:10,990 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\system.tmp_save
+2023-10-30 21:49:11,081 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\system.tmp
+2023-10-30 21:49:11,100 [INFO] CodeEngine:311 - oldGeneratedFile, C:\Project\first\first\Core\Inc\stm32f1xx_hal_conf.h_save
+2023-10-30 21:49:11,203 [INFO] CodeEngine:335 - Generated code: C:\Project\first\first\Core\Inc\stm32f1xx_hal_conf.h
+2023-10-30 21:49:11,221 [WARN] IPConfigManager:3431 - IP not found : TIM
+2023-10-30 21:49:11,222 [WARN] CodeGenerator:3754 - IP not found : null
+2023-10-30 21:49:11,239 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Inc\main.h_save
+2023-10-30 21:49:11,317 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Inc\main.h
+2023-10-30 21:49:11,332 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\main.c_save
+2023-10-30 21:49:11,448 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\main.c
+2023-10-30 21:49:12,045 [INFO] ProjectBuilder:2996 - Time for Copy HAL[1] : 228mS.
+2023-10-30 21:49:12,049 [INFO] ProjectBuilder:4304 - Project Generator version: 3.19.2
+2023-10-30 21:49:12,226 [INFO] ConfigFileManager:1483 - The Die is : DIE410
+2023-10-30 21:49:13,467 [INFO] ProjectBuilder:4505 - Time for Generating toolchain IDE Files: 1418mS.
+2023-10-30 21:49:13,468 [INFO] ProjectBuilder:2867 - Time for Copy CMSIS : 1mS.
+2023-10-30 21:49:13,473 [INFO] ProjectBuilder:2867 - Time for Copy CMSIS : 0mS.

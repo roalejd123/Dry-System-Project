@@ -1,0 +1,6 @@
+heaterController.c:12:6:temper_up	2
+heaterController.c:22:6:temper_down	2
+heaterController.c:33:6:setFixedTemper	1
+heaterController.c:37:5:getDesiredTemper	1
+heaterController.c:41:6:heaterControll	1
+heaterController.c:48:9:getHeaterState	1

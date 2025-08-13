@@ -1,0 +1,22 @@
+19:09:19 **** Incremental Build of configuration Debug for project 3rd ****
+make -j16 all 
+arm-none-eabi-gcc -o "3rd.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Project\3rd\3rd\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="3rd.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+c:\st\stm32cubeide_1.12.1\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.200.202301161003\tools\arm-none-eabi\bin\ld.exe: ./Core/Src/buttounController.o: in function `checkButton':
+C:/Project/3rd/3rd/Debug/../Core/Src/buttounController.c:37: undefined reference to `g_f_sw_up'
+c:\st\stm32cubeide_1.12.1\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.200.202301161003\tools\arm-none-eabi\bin\ld.exe: C:/Project/3rd/3rd/Debug/../Core/Src/buttounController.c:37: undefined reference to `g_f_sw_down'
+c:\st\stm32cubeide_1.12.1\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.200.202301161003\tools\arm-none-eabi\bin\ld.exe: C:/Project/3rd/3rd/Debug/../Core/Src/buttounController.c:37: undefined reference to `g_f_sw_fix'
+c:\st\stm32cubeide_1.12.1\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.200.202301161003\tools\arm-none-eabi\bin\ld.exe: C:/Project/3rd/3rd/Debug/../Core/Src/buttounController.c:37: undefined reference to `g_f_sw_on'
+c:\st\stm32cubeide_1.12.1\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.200.202301161003\tools\arm-none-eabi\bin\ld.exe: ./Core/Src/stm32f1xx_it.o: in function `EXTI0_IRQHandler':
+C:/Project/3rd/3rd/Debug/../Core/Src/stm32f1xx_it.c:210: undefined reference to `g_f_sw_up'
+c:\st\stm32cubeide_1.12.1\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.200.202301161003\tools\arm-none-eabi\bin\ld.exe: ./Core/Src/stm32f1xx_it.o: in function `EXTI1_IRQHandler':
+C:/Project/3rd/3rd/Debug/../Core/Src/stm32f1xx_it.c:225: undefined reference to `g_f_sw_fix'
+c:\st\stm32cubeide_1.12.1\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.200.202301161003\tools\arm-none-eabi\bin\ld.exe: ./Core/Src/stm32f1xx_it.o: in function `EXTI2_IRQHandler':
+C:/Project/3rd/3rd/Debug/../Core/Src/stm32f1xx_it.c:239: undefined reference to `g_f_sw_down'
+c:\st\stm32cubeide_1.12.1\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.200.202301161003\tools\arm-none-eabi\bin\ld.exe: ./Core/Src/stm32f1xx_it.o: in function `EXTI15_10_IRQHandler':
+C:/Project/3rd/3rd/Debug/../Core/Src/stm32f1xx_it.c:281: undefined reference to `g_f_sw_on'
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:65: 3rd.elf] Error 1
+"make -j16 all" terminated with exit code 2. Build might be incomplete.
+
+19:09:21 Build Failed. 14 errors, 0 warnings. (took 2s.153ms)
+

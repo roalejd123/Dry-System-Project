@@ -1,0 +1,6 @@
+../Core/Src/heaterController.c:12:6:temper_up	8	static
+../Core/Src/heaterController.c:22:6:temper_down	8	static
+../Core/Src/heaterController.c:33:6:setFixedTemper	4	static
+../Core/Src/heaterController.c:37:5:getDesiredTemper	4	static
+../Core/Src/heaterController.c:41:6:heaterControll	16	static
+../Core/Src/heaterController.c:48:9:getHeaterState	4	static

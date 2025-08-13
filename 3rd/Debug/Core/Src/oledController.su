@@ -1,0 +1,3 @@
+../Core/Src/oledController.c:5:6:opening	8	static
+../Core/Src/oledController.c:43:6:printDefault	8	static
+../Core/Src/oledController.c:59:6:printTemper	120	static

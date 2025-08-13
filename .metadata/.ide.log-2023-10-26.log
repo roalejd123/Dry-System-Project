@@ -1,0 +1,33 @@
+2023-10-30 21:09:07,259 [INFO] Gpio:273 - dependency for GPIO []
+2023-10-30 21:09:38,329 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 503944928 Bytes (579862528)
+2023-10-30 21:10:03,490 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 509370408 Bytes (579862528)
+2023-10-30 21:10:04,853 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 525422912 Bytes (579862528)
+2023-10-30 21:10:06,628 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 509899752 Bytes (579862528)
+2023-10-30 21:10:07,363 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2023-10-30 21:10:07,364 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2023-10-30 21:10:07,364 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2023-10-30 21:10:07,368 [INFO] CodeGenerator:793 - code generatio: config db path: C:\ST\STM32CubeIDE_1.12.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.8.1.202304191431\\db\
+2023-10-30 21:10:07,724 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\license.tmp_save
+2023-10-30 21:10:08,298 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\license.tmp
+2023-10-30 21:10:08,457 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\gpio.tmp_save
+2023-10-30 21:10:08,653 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\gpio.tmp
+2023-10-30 21:10:08,690 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\stm32f1xx_it.c_save
+2023-10-30 21:10:08,897 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\stm32f1xx_it.c
+2023-10-30 21:10:08,923 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Inc\stm32f1xx_it.h_save
+2023-10-30 21:10:09,052 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Inc\stm32f1xx_it.h
+2023-10-30 21:10:09,131 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\stm32f1xx_hal_msp.c_save
+2023-10-30 21:10:09,253 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\stm32f1xx_hal_msp.c
+2023-10-30 21:10:09,265 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\MXTmpFiles\system.tmp_save
+2023-10-30 21:10:09,335 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\MXTmpFiles\system.tmp
+2023-10-30 21:10:09,363 [INFO] CodeEngine:311 - oldGeneratedFile, C:\Project\first\first\Core\Inc\stm32f1xx_hal_conf.h_save
+2023-10-30 21:10:09,457 [INFO] CodeEngine:335 - Generated code: C:\Project\first\first\Core\Inc\stm32f1xx_hal_conf.h
+2023-10-30 21:10:09,526 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Inc\main.h_save
+2023-10-30 21:10:09,634 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Inc\main.h
+2023-10-30 21:10:09,659 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Project\first\first\Core\Src\main.c_save
+2023-10-30 21:10:09,841 [INFO] CodeEngine:279 - Generated code: C:\Project\first\first\Core\Src\main.c
+2023-10-30 21:10:10,658 [INFO] ProjectBuilder:2996 - Time for Copy HAL[1] : 313mS.
+2023-10-30 21:10:10,671 [INFO] ProjectBuilder:4304 - Project Generator version: 3.19.2
+2023-10-30 21:10:10,952 [INFO] ConfigFileManager:1483 - The Die is : DIE410
+2023-10-30 21:10:10,975 [INFO] ApiDbMcu:507 - Load IP Config File for FATFS
+2023-10-30 21:10:11,016 [INFO] ApiDbMcu:507 - Load IP Config File for FREERTOS
+2023-10-30 21:10:11,044 [INFO] ApiDbMcu:507 - Load IP Config File for USB_DEVICE
